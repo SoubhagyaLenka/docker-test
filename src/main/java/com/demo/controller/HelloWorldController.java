@@ -8,6 +8,6 @@ public class HelloWorldController {
 
 	 @GetMapping("/hello")
 	    public String hello() {
-	        return "Hello from demo-app using Docker";
+	        return "Pankaj Sir Academy-bengaluru";
 	    }
 }
